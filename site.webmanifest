@@ -1,0 +1,10 @@
+{
+  "name": "PRO Жизнь",
+  "short_name": "PRO Жизнь",
+  "description": "Конфиденциальная помощь семье в ситуации зависимости",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#0f3d35",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "64x64", "type": "image/svg+xml"}]
+}
